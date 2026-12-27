@@ -1,0 +1,28 @@
+// TOUT LE TEXTE DU SITE EST ICI. Modifie ce qui est entre guillemets.
+const SITE = {
+  nom: "Happi Ondobo",
+  titre: ["DÉVELOPPEUR", "— PYTHON & SÉCURITÉ"],
+  intro: "Développeur Python orienté machine learning et cybersécurité, basé à Moscou.",
+  email: "happiondobo1@gmail.com",
+  github: "https://github.com/HappiOndobo",
+  bande: ["Python","Django","React","Node.js","PHP","JavaScript","TLS","HTTPS","SSH","AES-256","OAuth 2.0"],
+  code: ["model = IsolationForest()","model.fit(network_traffic)","alerts = model.predict(packets)","if -1 in alerts:","    firewall.block(source_ip)"],
+  apropos: "Titulaire d’un M.Sc. en sécurité de l’information (MTUCI Moscou, 2026, diplôme rouge) et d’une licence professionnelle en génie logiciel (IAI Cameroun). Je développe des applications web et j’applique le machine learning à la sécurité.",
+  competences: {
+    "Web": ["Python / Django","React","Node.js","PHP / JavaScript"],
+    "Sécurité": ["Cybersécurité","Sécurité IoT"],
+    "Données": ["Machine learning appliqué","Streamlit","Plotly"]
+  },
+  processus: [
+    ["Recherche","Je commence par comprendre le besoin, les utilisateurs et les risques."],
+    ["Stratégie","Je planifie l’architecture et la sécurité avant de coder."],
+    ["Développement","Je construis par étapes, je teste et je corrige."]
+  ],
+  projets: [
+    ["Network Traffic Anomaly Visualizer","Détection d’anomalies réseau avec Streamlit, Isolation Forest et Plotly."],
+    ["Agrobizz","Commerce électronique agricole, projet de fin d’études DTS."],
+    ["Zepythagore","Plateforme étudiants et professeurs, réalisée au club IAI_DEV."],
+    ["Certification des artistes","Plateforme pour le ministère des Arts et de la Culture."]
+  ],
+  chiffres: [["4","projets présentés"],["2","diplômes"],["3","domaines : web, sécurité, ML"]]
+};
