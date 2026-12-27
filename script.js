@@ -9,7 +9,10 @@ $("code").innerHTML = SITE.code.map((l, i) => `<div style="animation-delay:${i *
 $("bande").innerHTML = [...SITE.bande, ...SITE.bande].map(t => `<span>⬢ ${t}</span>`).join("");
 $("competences").innerHTML = Object.entries(SITE.competences).map(([t, l]) => `<div><h3>${t}</h3><ul>${l.map(x => `<li>${x}</li>`).join("")}</ul></div>`).join("");
 $("etapes").innerHTML = SITE.processus.map(([t, d], i) => `<div class="etape"><h3>0${i + 1}. ${t}</h3><p>${d}</p></div>`).join("");
-$("liste").innerHTML = SITE.projets.map(([t, d]) => `<article><h3>${t}</h3><p>${d}</p><a href="${SITE.github}">Voir sur GitHub →</a></article>`).join("");
+// Fabrique une carte ; "lien" est vide pour les projets en cours.
+const carte = ([t, d, img], lien) => `<article>${img ? `<img src="${img}" alt="Aperçu de ${t}">` : ""}<h3>${t}</h3><p>${d}</p>${lien}</article>`;
+$("liste-encours").innerHTML = SITE.encours.map(p => carte(p, "<b class=\"statut\">● En cours</b>")).join("");
+$("liste").innerHTML = SITE.projets.map(p => carte(p, `<a href="${SITE.github}">Voir sur GitHub →</a>`)).join("");
 $("chiffres").innerHTML = SITE.chiffres.map(([n, t]) => `<div><b>${n}</b> ${t}</div>`).join("");
 $("mail").textContent = SITE.email;
 $("mail").href = "mailto:" + SITE.email;

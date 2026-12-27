@@ -31,6 +31,8 @@ section{padding-top:56px;padding-bottom:56px}
 .sombre{background:var(--carte)}
 .grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:24px}
 .deux{grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr))}
+article img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;border-radius:8px;margin-top:16px}
+.statut{color:var(--bleu)}
 article{border:1px solid #23336b;background:var(--carte);border-radius:12px;padding:8px 24px 24px;transition:.3s}
 article:hover{transform:translateY(-6px);border-color:var(--bleu)}
 .etape{display:flex;flex-wrap:wrap;gap:8px 48px;border-left:3px solid var(--bleu);padding-left:24px}
